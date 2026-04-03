@@ -1,0 +1,155 @@
+/* ------------------------------
+   MODERN BLUE THEME – BISTRO LOUNGE
+   ------------------------------ */
+
+:root {
+    --bg-dark: #0a0f1f;
+    --bg-card: #111a2e;
+    --accent: #3b82f6; /* bright blue */
+    --accent-strong: #1d4ed8;
+    --accent-soft: rgba(59, 130, 246, 0.2);
+    --text-main: #e2e8f0;
+    --text-muted: #94a3b8;
+    --border-subtle: rgba(148, 163, 184, 0.3);
+}
+
+/* Global */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: radial-gradient(circle at top, #1e3a8a 0%, #0a0f1f 60%);
+    color: var(--text-main);
+}
+
+/* NAVBAR */
+.navbar {
+    background: rgba(15, 23, 42, 0.9);
+    border-bottom: 1px solid var(--border-subtle);
+    backdrop-filter: blur(12px);
+}
+
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.4rem;
+    color: var(--accent) !important;
+}
+
+.nav-link {
+    color: var(--text-muted) !important;
+    font-weight: 500;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--accent) !important;
+}
+
+/* HERO */
+.hero-section {
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    padding: 4rem 1.2rem;
+}
+
+.hero-title {
+    font-size: 3rem;
+    font-weight: 800;
+    color: var(--accent);
+    text-transform: uppercase;
+}
+
+.hero-subtitle {
+    max-width: 650px;
+    margin: 1rem auto;
+    color: var(--text-muted);
+    font-size: 1.1rem;
+}
+
+/* BUTTONS */
+.btn-primary-modern {
+    background: linear-gradient(135deg, var(--accent), var(--accent-strong));
+    border: none;
+    padding: 0.8rem 1.8rem;
+    border-radius: 999px;
+    color: white;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.btn-primary-modern:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(59, 130, 246, 0.45);
+}
+
+.btn-outline-modern {
+    border: 1.5px solid var(--accent);
+    padding: 0.8rem 1.8rem;
+    border-radius: 999px;
+    color: var(--accent);
+    font-weight: 600;
+}
+
+.btn-outline-modern:hover {
+    background: var(--accent-soft);
+    border-color: var(--accent-strong);
+    transform: translateY(-2px);
+}
+
+/* MENU CARDS */
+.menu-section {
+    padding: 3rem 1.5rem;
+}
+
+.menu-card {
+    background: linear-gradient(145deg, #0a0f1f, #111a2e);
+    border-radius: 1.25rem;
+    padding: 1.4rem;
+    border: 1px solid var(--border-subtle);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.45);
+}
+
+.menu-card .price {
+    color: var(--accent);
+    font-weight: 700;
+}
+
+/* ADMIN TABLE */
+.table-modern thead {
+    background: #1e3a8a !important;
+    color: white;
+}
+
+.table-modern tbody tr:hover {
+    background: rgba(59, 130, 246, 0.08);
+}
+
+/* AUTH PAGES */
+.auth-card {
+    background: #111a2e;
+    border: 1px solid var(--border-subtle);
+    border-radius: 1.25rem;
+    padding: 2rem 2.4rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.55);
+}
+
+input.form-control {
+    background: #0a0f1f;
+    border: 1px solid var(--border-subtle);
+    color: white;
+}
+
+input.form-control:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 2px var(--accent-soft);
+}
+
+/* FOOTER */
+.footer {
+    background: rgba(15, 23, 42, 0.9);
+    border-top: 1px solid var(--border-subtle);
+    padding: 1rem 0;
+    text-align: center;
+    color: var(--text-muted);
+}

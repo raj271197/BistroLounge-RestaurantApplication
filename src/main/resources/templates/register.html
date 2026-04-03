@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="fragments/header :: head('Register - Bistro Lounge')"></head>
+<body class="bg-dark text-light d-flex flex-column min-vh-100">
+<div th:replace="fragments/header :: navbar"></div>
+
+<main class="flex-fill d-flex align-items-center">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-5">
+                <div class="card bg-black border border-warning shadow-lg">
+                    <div class="card-body p-4">
+                        <h3 class="card-title text-center text-warning mb-4">Create Account</h3>
+
+                        <form th:action="@{/register}" th:object="${registrationForm}" method="post">
+                            <div class="mb-3">
+                                <label class="form-label text-light">Username</label>
+                                <input type="text" th:field="*{username}" class="form-control bg-dark text-light border-warning">
+                                <div class="text-danger small" th:if="${#fields.hasErrors('username')}"
+                                     th:errors="*{username}"></div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label text-light">Password</label>
+                                <input type="password" th:field="*{password}" class="form-control bg-dark text-light border-warning">
+                                <div class="text-danger small" th:if="${#fields.hasErrors('password')}"
+                                     th:errors="*{password}"></div>
+                            </div>
+
+                            <div class="d-grid">
+                                <button type="submit" class="btn btn-warning fw-semibold">Sign Up</button>
+                            </div>
+                        </form>
+
+                        <p class="text-center text-secondary mt-3 mb-0">
+                            Already have an account?
+                            <a th:href="@{/login}" class="text-warning text-decoration-none">Login here</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<div th:replace="fragments/footer :: footer"></div>
+</body>
+</html>
